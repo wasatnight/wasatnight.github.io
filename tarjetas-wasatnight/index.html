@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Tarjetas de presentación | Wasatnight</title>
+  <link rel="icon" href="cards-assets/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="cards.css">
+  <script>if(new URLSearchParams(location.search).get("modo")==="captura")document.documentElement.classList.add("is-capture");</script>
+  <script src="cards-assets/art-assets.js" defer></script>
+  <script src="cards-art.js" defer></script>
+  <script src="cards.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <span class="brand"><svg aria-hidden="true" viewBox="0 0 64 64" fill="currentColor"><path d="M4 15h10l9 22 9-22h8l9 22 9-22h6L49 51h-5L36 32l-8 19h-7z"/></svg>wasatnight<span>.</span></span>
+      <a class="reference" href="https://wasatnight.github.io/software-solutions/" target="_blank" rel="noopener noreferrer">Software Solutions <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <div class="wrap project">
+      <header class="intro">
+        <h1>Tarjetas de <span>presentación</span></h1>
+        <p>Compara tres propuestas y revisa las dos caras en cada región.</p>
+      </header>
+
+      <section class="toolbar" aria-label="Controles de previsualización y exportación">
+        <div class="view-controls">
+          <label>Región<select id="region">
+            <option value="oaxaca">Oaxaca</option>
+            <option value="sonora">Sonora</option>
+            <option value="amozoc">Amozoc, Puebla</option>
+            <option value="pachuca">Pachuca</option>
+          </select></label>
+          <label>Caras<select id="face"><option value="both">Ambas</option><option value="front">Frontal</option><option value="back">Posterior</option></select></label>
+          <label class="bleed"><input id="bleed" type="checkbox"><span>Sangrado de 3 mm</span></label>
+          <output class="measure" id="measure" for="bleed">90 × 55 mm</output>
+        </div>
+        <div class="file-controls">
+          <label>Propuesta para exportar<select id="proposal"><option value="A">A · Minimalista editorial</option><option value="B">B · Identidad visual inmersiva</option><option value="C">C · Premium corporativa</option></select></label>
+          <label>Resolución PNG<select id="resolution"><option value="300">300 DPI</option><option value="600">600 DPI</option></select></label>
+          <div class="download-actions" aria-label="Exportación de prueba">
+            <button type="button" data-export="png">PNG</button>
+            <button type="button" data-export="svg">SVG</button>
+            <button type="button" data-export="pdf">PDF de impresión</button>
+            <button type="button" id="capture" class="capture-link">Modo captura <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg></button>
+          </div>
+        </div>
+        <p id="status" role="status" hidden></p>
+      </section>
+      <div id="gallery" class="gallery" aria-label="Propuestas de tarjetas"></div>
+    </div>
+    <div id="capture-stage" aria-label="Arte para captura"></div>
+  </main>
+</body>
+</html>
