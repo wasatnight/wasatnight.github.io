@@ -8,7 +8,7 @@
     paper:"#f4f1f8", ink:"#241735", muted:"#514766", pale:"#eee7fa", paleLine:"#d8cfe6", white:"#ffffff"
   };
   const regions = {
-    oaxaca:{name:"Oaxaca", phone:"958 325 1958"},
+    oaxaca:{name:"Oaxaca", phone:"951 325 1958"},
     sonora:{name:"Sonora", phone:"662 473 8186"},
     amozoc:{name:"Amozoc, Puebla", phone:"222 859 4177"},
     pachuca:{name:"Pachuca", phone:"771 207 5607"}
