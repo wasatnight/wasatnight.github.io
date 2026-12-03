@@ -6,8 +6,7 @@
     "software": 7,
     "web": 4,
     "demo": 11,
-    "brand": 2,
-    "total": 24
+    "total": 22
   },
   "archive": [
     {
@@ -217,40 +216,6 @@
       "url": "https://wasatnight.github.io/rifa-casa-sierra-azul/",
       "repo": "https://github.com/wasatnight/rifa-casa-sierra-azul",
       "embedded": false
-    },
-    {
-      "id": "flyer-wasatnight",
-      "title": "Wasatnight · Digital Flyer",
-      "category": "brand",
-      "enType": "Digital brand piece",
-      "esType": "Pieza de marca digital",
-      "en": "A responsive presentation of the studio and its services, designed for sharing.",
-      "es": "Presentación responsive del estudio y sus servicios, diseñada para compartir.",
-      "tech": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "url": "https://wasatnight.github.io/flyer-wasatnight/",
-      "repo": "https://github.com/wasatnight/wasatnight.github.io/tree/main/flyer-wasatnight",
-      "embedded": true
-    },
-    {
-      "id": "tarjetas-wasatnight",
-      "title": "Wasatnight · Digital Cards",
-      "category": "brand",
-      "enType": "Digital brand piece",
-      "esType": "Pieza de marca digital",
-      "en": "A browser-based collection of visual business cards and print-ready brand layouts.",
-      "es": "Colección de tarjetas visuales y composiciones de marca preparadas para impresión desde el navegador.",
-      "tech": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "url": "https://wasatnight.github.io/tarjetas-wasatnight/",
-      "repo": "https://github.com/wasatnight/wasatnight.github.io/tree/main/tarjetas-wasatnight",
-      "embedded": true
     }
   ],
   "skills": [
@@ -415,7 +380,7 @@
       "proof": "Radiestesia / Software Solutions"
     }
   ],
-  "excluded": "Private repositories, profile README repository and portfolio self-reference are not catalogued as project entries.",
+  "excluded": "Private repositories, profile README repository, portfolio self-reference, the digital flyer and business cards are not catalogued as project entries. The two excluded brand pages remain hosted and unchanged.",
   "featured": [
     {
       "id": "api-sentinel",
