@@ -1,0 +1,577 @@
+{
+  "updated": "2026-12-03",
+  "profile": "https://github.com/wasatnight",
+  "preservedDesign": "Published charcoal, stone and cream photographic portfolio",
+  "counts": {
+    "software": 7,
+    "web": 4,
+    "demo": 11,
+    "brand": 2,
+    "total": 24
+  },
+  "archive": [
+    {
+      "id": "software-solutions",
+      "title": "Software Solutions",
+      "category": "web",
+      "enType": "Studio website",
+      "esType": "Web de estudio",
+      "en": "A digital studio website presenting software, web and automation services.",
+      "es": "Sitio de estudio digital que presenta servicios de software, desarrollo web y automatización.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Motion"
+      ],
+      "url": "https://wasatnight.github.io/software-solutions/",
+      "repo": "https://github.com/wasatnight/software-solutions",
+      "embedded": false
+    },
+    {
+      "id": "cafebre-oaxaca-demo",
+      "title": "Cafébre Oaxaca",
+      "category": "demo",
+      "enType": "Independent concept",
+      "esType": "Propuesta independiente",
+      "en": "An editorial coffee experience with a bilingual menu and motion-led storytelling.",
+      "es": "Experiencia editorial de café, con carta bilingüe y narrativa visual con movimiento.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "GSAP"
+      ],
+      "url": "https://wasatnight.github.io/cafebre-oaxaca-demo/",
+      "repo": "https://github.com/wasatnight/cafebre-oaxaca-demo",
+      "embedded": false
+    },
+    {
+      "id": "cafeto-cacao-demo",
+      "title": "Cafeto Cacao",
+      "category": "demo",
+      "enType": "Independent concept",
+      "esType": "Propuesta independiente",
+      "en": "A bilingual café concept with a digital menu and separate Spanish and English routes.",
+      "es": "Propuesta bilingüe para cafetería, con carta digital y rutas en español e inglés.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "url": "https://wasatnight.github.io/cafeto-cacao-demo/",
+      "repo": "https://github.com/wasatnight/cafeto-cacao-demo",
+      "embedded": false
+    },
+    {
+      "id": "nono-cafe-demo",
+      "title": "Nono Café",
+      "category": "demo",
+      "enType": "Unofficial design concept",
+      "esType": "Propuesta de diseño no oficial",
+      "en": "A bilingual café prototype with an editorial cover, sample menu and location information.",
+      "es": "Prototipo bilingüe de cafetería con portada editorial, carta de muestra y ubicación.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "url": "https://wasatnight.github.io/nono-cafe-demo/",
+      "repo": "https://github.com/wasatnight/nono-cafe-demo",
+      "embedded": false
+    },
+    {
+      "id": "viditadegatitos-preview",
+      "title": "Vidita de Gatitos",
+      "category": "demo",
+      "enType": "Public preview",
+      "esType": "Vista previa pública",
+      "en": "A cat-life journal with an interactive gallery, personality quiz and a hide-and-seek game. Dynamic publishing is not connected in this preview.",
+      "es": "Diario gatuno con galería interactiva, test de personalidad y juego de escondite. La publicación dinámica no está conectada en esta vista previa.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GSAP"
+      ],
+      "url": "https://wasatnight.github.io/viditadegatitos-preview/",
+      "repo": "https://github.com/wasatnight/viditadegatitos-preview",
+      "embedded": false
+    },
+    {
+      "id": "guacamoles-demo",
+      "title": "Guacamoles Mexican Bowls",
+      "category": "demo",
+      "enType": "Unofficial design concept",
+      "esType": "Propuesta de diseño no oficial",
+      "en": "A restaurant concept with a bowl configurator, menu filters and a simulated pickup flow.",
+      "es": "Propuesta gastronómica con configurador de bowls, filtros de carta y flujo de recogida simulado.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Zod"
+      ],
+      "url": "https://wasatnight.github.io/guacamoles-demo/",
+      "repo": "https://github.com/wasatnight/guacamoles-demo",
+      "embedded": false
+    },
+    {
+      "id": "tacos-jaas-la-paloma-demo",
+      "title": "Tacos JAAS La Paloma",
+      "category": "demo",
+      "enType": "Unofficial design concept",
+      "esType": "Propuesta de diseño no oficial",
+      "en": "An independent menu and local-cart demo. It does not receive orders or process payments.",
+      "es": "Demo independiente de carta y carrito local. No recibe pedidos ni procesa pagos.",
+      "tech": [
+        "React",
+        "React Router",
+        "Motion"
+      ],
+      "url": "https://wasatnight.github.io/tacos-jaas-la-paloma-demo/",
+      "repo": "https://github.com/wasatnight/tacos-jaas-la-paloma-demo",
+      "embedded": false
+    },
+    {
+      "id": "bitachera-taco-grill",
+      "title": "Bitachera Taco Grill",
+      "category": "demo",
+      "enType": "Independent concept",
+      "esType": "Propuesta independiente",
+      "en": "A Sonoran restaurant concept with a digital menu and a demonstrative pickup journey.",
+      "es": "Propuesta gastronómica sonorense con carta digital y recorrido de recogida de demostración.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "url": "https://wasatnight.github.io/bitachera-taco-grill/",
+      "repo": "https://github.com/wasatnight/bitachera-taco-grill",
+      "embedded": false
+    },
+    {
+      "id": "taquerias-el-chino-demo",
+      "title": "Taquerías El Chino",
+      "category": "demo",
+      "enType": "Independent concept",
+      "esType": "Propuesta independiente",
+      "en": "A restaurant demo with a digital menu, product configuration and a sample pickup flow.",
+      "es": "Demo gastronómica con menú digital, configuración de productos y recorrido de recogida de muestra.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "url": "https://wasatnight.github.io/taquerias-el-chino-demo/",
+      "repo": "https://github.com/wasatnight/wasatnight.github.io/tree/main/taquerias-el-chino-demo",
+      "embedded": true
+    },
+    {
+      "id": "don-bara",
+      "title": "Don Bara",
+      "category": "demo",
+      "enType": "Design concept",
+      "esType": "Propuesta de diseño",
+      "en": "A barber-supply storefront concept with a product catalogue and a distinct visual identity.",
+      "es": "Propuesta de escaparate para productos de barbería, con catálogo e identidad visual propia.",
+      "tech": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
+      "url": "https://wasatnight.github.io/don-bara/",
+      "repo": "https://github.com/wasatnight/wasatnight.github.io/tree/main/don-bara",
+      "embedded": true
+    },
+    {
+      "id": "aluminio-vidrio-carrusel",
+      "title": "Aluminio y Vidrio Carrusel",
+      "category": "demo",
+      "enType": "Commercial demo",
+      "esType": "Demo comercial",
+      "en": "An interactive product catalogue and custom quotation experience for aluminium and glass.",
+      "es": "Catálogo interactivo de productos y experiencia de cotización personalizada para aluminio y vidrio.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "url": "https://wasatnight.github.io/aluminio-vidrio-carrusel/",
+      "repo": "https://github.com/wasatnight/aluminio-vidrio-carrusel",
+      "embedded": false
+    },
+    {
+      "id": "rifa-casa-sierra-azul",
+      "title": "Casa Sierra Azul",
+      "category": "demo",
+      "enType": "Property preview",
+      "esType": "Vista previa inmobiliaria",
+      "en": "A property presentation for the Mi Nuevo Hogar project, published as a preview.",
+      "es": "Presentación inmobiliaria del proyecto Mi Nuevo Hogar, publicada como vista previa.",
+      "tech": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
+      "url": "https://wasatnight.github.io/rifa-casa-sierra-azul/",
+      "repo": "https://github.com/wasatnight/rifa-casa-sierra-azul",
+      "embedded": false
+    },
+    {
+      "id": "flyer-wasatnight",
+      "title": "Wasatnight · Digital Flyer",
+      "category": "brand",
+      "enType": "Digital brand piece",
+      "esType": "Pieza de marca digital",
+      "en": "A responsive presentation of the studio and its services, designed for sharing.",
+      "es": "Presentación responsive del estudio y sus servicios, diseñada para compartir.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "url": "https://wasatnight.github.io/flyer-wasatnight/",
+      "repo": "https://github.com/wasatnight/wasatnight.github.io/tree/main/flyer-wasatnight",
+      "embedded": true
+    },
+    {
+      "id": "tarjetas-wasatnight",
+      "title": "Wasatnight · Digital Cards",
+      "category": "brand",
+      "enType": "Digital brand piece",
+      "esType": "Pieza de marca digital",
+      "en": "A browser-based collection of visual business cards and print-ready brand layouts.",
+      "es": "Colección de tarjetas visuales y composiciones de marca preparadas para impresión desde el navegador.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "url": "https://wasatnight.github.io/tarjetas-wasatnight/",
+      "repo": "https://github.com/wasatnight/wasatnight.github.io/tree/main/tarjetas-wasatnight",
+      "embedded": true
+    }
+  ],
+  "skills": [
+    {
+      "en": "Web interfaces",
+      "es": "Interfaces web",
+      "icon": "code",
+      "descEn": "Responsive experiences, reusable components and purposeful motion.",
+      "descEs": "Experiencias responsive, componentes reutilizables y movimiento con intención.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Vite",
+        "React Router",
+        "TanStack Query",
+        "Recharts",
+        "Zod",
+        "Motion",
+        "GSAP"
+      ],
+      "url": "https://github.com/wasatnight/guacamoles-demo",
+      "proof": "Guacamoles / Cafébre"
+    },
+    {
+      "en": "Backend & APIs",
+      "es": "Backend y APIs",
+      "icon": "data",
+      "descEn": "Service logic, validation and communication between applications.",
+      "descEs": "Lógica de servicios, validación y comunicación entre aplicaciones.",
+      "tags": [
+        "Python",
+        "PHP",
+        "FastAPI",
+        "Flask",
+        "Pydantic",
+        "HTTPX",
+        "Uvicorn",
+        "REST APIs",
+        "Node.js"
+      ],
+      "url": "https://github.com/wasatnight/api-sentinel",
+      "proof": "API Sentinel / SupportFlow AI"
+    },
+    {
+      "en": "Data & services",
+      "es": "Datos y servicios",
+      "icon": "data",
+      "descEn": "Local persistence, relational data and connected web services.",
+      "descEs": "Persistencia local, datos relacionales y servicios web conectados.",
+      "tags": [
+        "PostgreSQL",
+        "SQLite",
+        "MySQL",
+        "SQLAlchemy",
+        "Alembic",
+        "Psycopg",
+        "Supabase",
+        "Supabase Edge Functions",
+        "Resend API"
+      ],
+      "url": "https://gruposichih.com.mx",
+      "proof": "Grupo SI / TrackBet"
+    },
+    {
+      "en": "Desktop software",
+      "es": "Software de escritorio",
+      "icon": "screen",
+      "descEn": "Useful local applications for Windows, built around real workflows.",
+      "descEs": "Aplicaciones locales para Windows, pensadas para tareas concretas.",
+      "tags": [
+        "C#",
+        ".NET 10",
+        "WPF",
+        "Python",
+        "PySide6",
+        "Electron",
+        "PyInstaller",
+        "Inno Setup"
+      ],
+      "url": "https://github.com/wasatnight/PDF-de-Bolsillo",
+      "proof": "PDF de Bolsillo / FotoLista / Ordena"
+    },
+    {
+      "en": "Local AI",
+      "es": "IA local",
+      "icon": "ai",
+      "descEn": "Speech recognition and language models, with human review.",
+      "descEs": "Reconocimiento de voz y modelos de lenguaje, con revisión humana.",
+      "tags": [
+        "Whisper Base / Small",
+        "Transformers.js",
+        "Silero VAD",
+        "Ollama",
+        "Web Workers",
+        "Web Audio API"
+      ],
+      "url": "https://github.com/wasatnight/voxtexto",
+      "proof": "VoxTexto / SupportFlow AI"
+    },
+    {
+      "en": "Media & documents",
+      "es": "Imagen y documentos",
+      "icon": "creative",
+      "descEn": "Image processing, document generation and practical exports.",
+      "descEs": "Procesamiento de imágenes, generación de documentos y exportación.",
+      "tags": [
+        "Pillow",
+        "pillow-heif",
+        "PDFsharp",
+        "pdfmake",
+        "docx",
+        "jsPDF",
+        "JSON",
+        "CSV",
+        "SRT / WebVTT"
+      ],
+      "url": "https://github.com/wasatnight/FotoLista",
+      "proof": "FotoLista / PDF de Bolsillo / VoxTexto"
+    },
+    {
+      "en": "Quality & delivery",
+      "es": "Calidad y entrega",
+      "icon": "testing",
+      "descEn": "Repeatable checks, version control and automated delivery.",
+      "descEs": "Verificaciones repetibles, control de versiones y entrega automatizada.",
+      "tags": [
+        "Git",
+        "GitHub",
+        "GitHub Actions",
+        "Pytest",
+        "unittest",
+        "Vitest",
+        "Playwright",
+        "axe-core",
+        "Ruff",
+        "Oxlint",
+        "Swagger / OpenAPI"
+      ],
+      "url": "https://github.com/wasatnight/api-sentinel",
+      "proof": "API Sentinel / VoxTexto"
+    },
+    {
+      "en": "Design & publishing",
+      "es": "Diseño y publicación",
+      "icon": "creative",
+      "descEn": "Visual craft, public previews and discoverable web content.",
+      "descEs": "Criterio visual, vistas previas públicas y contenido web fácil de encontrar.",
+      "tags": [
+        "Photoshop",
+        "Premiere Pro",
+        "After Effects",
+        "GitHub Pages",
+        "Hostinger",
+        "Technical SEO",
+        "Google Search Console",
+        "Google Maps"
+      ],
+      "url": "https://radiestesiamolecularintegral.com.mx",
+      "proof": "Radiestesia / Software Solutions"
+    }
+  ],
+  "excluded": "Private repositories, profile README repository and portfolio self-reference are not catalogued as project entries.",
+  "featured": [
+    {
+      "id": "api-sentinel",
+      "name": "API Sentinel",
+      "category": "software",
+      "url": "https://github.com/wasatnight/api-sentinel",
+      "status": "Public source / local application",
+      "stack": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "TanStack Query",
+        "Recharts"
+      ]
+    },
+    {
+      "id": "voxtexto",
+      "name": "VoxTexto",
+      "category": "software",
+      "url": "https://github.com/wasatnight/voxtexto",
+      "status": "Public source",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Whisper Base / Small",
+        "Transformers.js",
+        "Silero VAD",
+        "Electron",
+        "Vite",
+        "Web Workers",
+        "PWA"
+      ]
+    },
+    {
+      "id": "fotolista",
+      "name": "FotoLista",
+      "category": "software",
+      "url": "https://github.com/wasatnight/FotoLista",
+      "status": "Public source",
+      "stack": [
+        "Python",
+        "PySide6",
+        "Pillow",
+        "pillow-heif"
+      ]
+    },
+    {
+      "id": "ordena",
+      "name": "Ordena",
+      "category": "software",
+      "url": "https://github.com/wasatnight/Ordena",
+      "status": "Public source",
+      "stack": [
+        "Python",
+        "PySide6",
+        "SQLite"
+      ]
+    },
+    {
+      "id": "pdf-de-bolsillo",
+      "name": "PDF de Bolsillo",
+      "category": "software",
+      "url": "https://github.com/wasatnight/PDF-de-Bolsillo",
+      "status": "Public source",
+      "stack": [
+        "C#",
+        ".NET 10",
+        "WPF",
+        "PDFsharp"
+      ]
+    },
+    {
+      "id": "supportflow-ai",
+      "name": "SupportFlow AI",
+      "category": "software",
+      "url": "https://github.com/wasatnight/supportflow-ai",
+      "status": "Public source",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PySide6",
+        "PostgreSQL",
+        "Ollama"
+      ]
+    },
+    {
+      "id": "ciberpractico",
+      "name": "CiberPráctico",
+      "category": "web",
+      "url": "https://ciberpractico.com",
+      "status": "Published site",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "grupo-si",
+      "name": "Grupo SI",
+      "category": "web",
+      "url": "https://gruposichih.com.mx",
+      "status": "Published site",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Supabase",
+        "TypeScript",
+        "Supabase Edge Functions",
+        "Resend",
+        "jsPDF",
+        "PHP",
+        "Hostinger"
+      ]
+    },
+    {
+      "id": "radiestesia",
+      "name": "Radiestesia Molecular Integral",
+      "category": "web",
+      "url": "https://radiestesiamolecularintegral.com.mx",
+      "status": "Published site",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Supabase",
+        "Supabase Edge Functions",
+        "Resend API",
+        "Hostinger",
+        "Technical SEO",
+        "Google Search Console",
+        "Google Maps"
+      ]
+    },
+    {
+      "id": "trackbet",
+      "name": "TrackBet",
+      "category": "software",
+      "url": "https://github.com/wasatnight/trackbet-desktop",
+      "status": "In development",
+      "stack": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "SQLite",
+        "Uvicorn",
+        "HTML / CSS",
+        "Git / GitHub"
+      ]
+    }
+  ]
+}
