@@ -119,3 +119,51 @@
  .technology-group .tool-tags { margin:4pt 0; }
 }
 
+
+/* Real website covers for the twelve expanded catalogue entries. */
+.cinematic .archive-list {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:50px 36px;
+  border-top:0;
+}
+.cinematic .archive-project {
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  padding:0 0 24px;
+  min-width:0;
+}
+.archive-cover {
+  display:block;
+  width:100%;
+  aspect-ratio:8/5;
+  margin-bottom:23px;
+  overflow:hidden;
+  border:1px solid var(--edge);
+  background:var(--surface);
+  transition:border-color .18s ease;
+}
+.archive-cover img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+}
+.archive-cover:hover { border-color:var(--violet); }
+.archive-cover:focus-visible { outline:2px solid var(--violet); outline-offset:5px; }
+.cinematic .archive-detail { flex:1; margin-top:14px; }
+.cinematic .archive-identity h4 { font-size:29px; }
+.cinematic .archive-links { flex-direction:row; align-items:center; gap:25px; padding-top:18px; }
+@media(max-width:850px) and (min-width:701px) {
+  .cinematic .archive-list { gap:36px 25px; }
+  .cinematic .archive-identity h4 { font-size:26px; }
+}
+@media(max-width:700px) {
+  .cinematic .archive-list { grid-template-columns:minmax(0,1fr); gap:34px; }
+  .archive-cover { margin-bottom:21px; }
+  .cinematic .archive-identity h4 { font-size:28px; }
+}
+@media print { .archive-cover { display:none!important; } }
+

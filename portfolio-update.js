@@ -5,6 +5,7 @@
   const search = document.querySelector('[data-project-search]');
   const buttons = [...document.querySelectorAll('[data-project-filter]')];
   const projects = [...document.querySelectorAll('[data-project-id]')];
+  const previews = [...document.querySelectorAll('[data-preview-alt-en]')];
   const results = document.querySelector('[data-project-results]');
   const count = document.querySelector('[data-project-count]');
   const reset = document.querySelector('[data-project-reset]');
@@ -37,6 +38,7 @@
     empty.hidden = visible !== 0;
     reset.hidden = category === 'all' && query.length === 0;
     const spanish = root.lang === 'es';
+    previews.forEach(image => { image.alt = spanish ? image.dataset.previewAltEs : image.dataset.previewAltEn; });
     count.textContent = spanish ? visible + ' de ' + projects.length + ' proyectos' : visible + ' of ' + projects.length + ' projects';
     search.placeholder = spanish ? 'Proyecto o tecnología' : 'Project or technology';
     toolbar.querySelector('[role="group"]').setAttribute('aria-label', spanish ? 'Categorías de proyectos' : 'Project categories');

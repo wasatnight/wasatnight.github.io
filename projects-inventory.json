@@ -25,7 +25,15 @@
       ],
       "url": "https://wasatnight.github.io/software-solutions/",
       "repo": "https://github.com/wasatnight/software-solutions",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/software-solutions.jpg",
+        "width": 1440,
+        "height": 900,
+        "type": "Real interface screenshot",
+        "source": "https://wasatnight.github.io/software-solutions/",
+        "provenance": "Browser capture rendered from the published source and local assets."
+      }
     },
     {
       "id": "cafebre-oaxaca-demo",
@@ -43,7 +51,15 @@
       ],
       "url": "https://wasatnight.github.io/cafebre-oaxaca-demo/",
       "repo": "https://github.com/wasatnight/cafebre-oaxaca-demo",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/cafebre-oaxaca-demo.webp",
+        "width": 1440,
+        "height": 960,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/cafebre/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "cafeto-cacao-demo",
@@ -60,7 +76,15 @@
       ],
       "url": "https://wasatnight.github.io/cafeto-cacao-demo/",
       "repo": "https://github.com/wasatnight/cafeto-cacao-demo",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/cafeto-cacao-demo.webp",
+        "width": 1440,
+        "height": 960,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/cafeto-cacao/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "nono-cafe-demo",
@@ -77,7 +101,15 @@
       ],
       "url": "https://wasatnight.github.io/nono-cafe-demo/",
       "repo": "https://github.com/wasatnight/nono-cafe-demo",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/nono-cafe-demo.webp",
+        "width": 1440,
+        "height": 920,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/nono/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "viditadegatitos-preview",
@@ -95,7 +127,15 @@
       ],
       "url": "https://wasatnight.github.io/viditadegatitos-preview/",
       "repo": "https://github.com/wasatnight/viditadegatitos-preview",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/viditadegatitos-preview.webp",
+        "width": 1440,
+        "height": 980,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/vidita/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "guacamoles-demo",
@@ -113,7 +153,15 @@
       ],
       "url": "https://wasatnight.github.io/guacamoles-demo/",
       "repo": "https://github.com/wasatnight/guacamoles-demo",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/guacamoles-demo.webp",
+        "width": 1228,
+        "height": 989,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/guacamoles/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "tacos-jaas-la-paloma-demo",
@@ -130,7 +178,15 @@
       ],
       "url": "https://wasatnight.github.io/tacos-jaas-la-paloma-demo/",
       "repo": "https://github.com/wasatnight/tacos-jaas-la-paloma-demo",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/tacos-jaas-la-paloma-demo.webp",
+        "width": 1440,
+        "height": 920,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/tacos-jaas/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "bitachera-taco-grill",
@@ -147,7 +203,15 @@
       ],
       "url": "https://wasatnight.github.io/bitachera-taco-grill/",
       "repo": "https://github.com/wasatnight/bitachera-taco-grill",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/bitachera-taco-grill.webp",
+        "width": 1440,
+        "height": 920,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/bitachera/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "taquerias-el-chino-demo",
@@ -164,7 +228,15 @@
       ],
       "url": "https://wasatnight.github.io/taquerias-el-chino-demo/",
       "repo": "https://github.com/wasatnight/wasatnight.github.io/tree/main/taquerias-el-chino-demo",
-      "embedded": true
+      "embedded": true,
+      "preview": {
+        "path": "assets/previews/taquerias-el-chino-demo.webp",
+        "width": 1227,
+        "height": 947,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/el-chino/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "don-bara",
@@ -181,7 +253,15 @@
       ],
       "url": "https://wasatnight.github.io/don-bara/",
       "repo": "https://github.com/wasatnight/wasatnight.github.io/tree/main/don-bara",
-      "embedded": true
+      "embedded": true,
+      "preview": {
+        "path": "assets/previews/don-bara.webp",
+        "width": 1440,
+        "height": 920,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/don-bara/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "aluminio-vidrio-carrusel",
@@ -198,7 +278,15 @@
       ],
       "url": "https://wasatnight.github.io/aluminio-vidrio-carrusel/",
       "repo": "https://github.com/wasatnight/aluminio-vidrio-carrusel",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/aluminio-vidrio-carrusel.webp",
+        "width": 1440,
+        "height": 960,
+        "type": "Real interface screenshot",
+        "source": "https://github.com/wasatnight/software-solutions/blob/main/projects/carrusel/cover.webp",
+        "provenance": "Previously captured project interface, reused from the author's public studio repository."
+      }
     },
     {
       "id": "rifa-casa-sierra-azul",
@@ -215,7 +303,15 @@
       ],
       "url": "https://wasatnight.github.io/rifa-casa-sierra-azul/",
       "repo": "https://github.com/wasatnight/rifa-casa-sierra-azul",
-      "embedded": false
+      "embedded": false,
+      "preview": {
+        "path": "assets/previews/rifa-casa-sierra-azul.jpg",
+        "width": 1440,
+        "height": 900,
+        "type": "Real interface screenshot",
+        "source": "https://wasatnight.github.io/rifa-casa-sierra-azul/",
+        "provenance": "Browser capture rendered from the published source and local assets."
+      }
     }
   ],
   "skills": [

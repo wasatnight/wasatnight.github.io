@@ -10,7 +10,7 @@ Open `index.html`, or serve this folder with a local web server, for example `py
 
 The full-screen original landscape portrait is paired with an editorial serif title, charcoal surfaces and cream/sand accents. The portrait file is unchanged; colour treatment, entrance animations and the camera drift are applied through CSS. Desktop scrolling adds parallax. The motion control and the system reduced-motion preference stop automatic animation.
 
-The December 2026 catalogue includes 22 entries: 7 software projects, 4 websites, and 11 demos or public previews. Ten featured entries use real interface previews; the remaining projects form a compact editorial index. Category filters and accent-insensitive bilingual search work without network requests. With JavaScript disabled, all project entries remain available.
+The December 2026 catalogue includes 22 entries: 7 software projects, 4 websites, and 11 demos or public previews. All 22 catalogue entries have real interface previews. The twelve expanded website entries use static covers in a responsive editorial gallery. Category filters and accent-insensitive bilingual search work without network requests. With JavaScript disabled, all project entries remain available.
 
 The catalogue includes API Sentinel, VoxTexto, FotoLista, Ordena, PDF de Bolsillo, SupportFlow AI, TrackBet, CiberPráctico, Grupo SI, Radiestesia Molecular Integral, Software Solutions, Vidita de Gatitos, Nono Café, Cafébre Oaxaca, Cafeto Cacao, Tacos JAAS La Paloma, Guacamoles Mexican Bowls, Bitachera Taco Grill, Taquerías El Chino, Don Bara, Aluminio y Vidrio Carrusel, Casa Sierra Azul; the Wasatnight flyer and business cards are intentionally excluded from the catalogue, without deleting their hosted pages. Independent concepts are explicitly labelled; they are not presented as official client commissions. Private repositories are excluded. TrackBet remains in development and Tauri is not listed as implemented.
 
@@ -29,6 +29,8 @@ Technology groups cover web interfaces, APIs, data, desktop apps, local AI, medi
 - `assets/ivan-solano-mountains-original.jpg`: original landscape portrait.
 
 ## Project previews
+
+The twelve expanded website entries now have local, lazy-loaded cover images in `assets/previews/`. Ten covers reuse the author's real project captures from the public `software-solutions` repository (binary hashes checked against GitHub). Software Solutions and Casa Sierra Azul use fresh browser captures of their published source and assets. Covers link to the project, preserve the full screenshot without distortion, include bilingual alternative text, and remain static under reduced-motion preferences. Capture provenance and image dimensions are recorded in `projects-inventory.json`. No flyer or business-card entries are included.
 
 VoxTexto uses the author's supplied GIF. PDF de Bolsillo uses the real demo GIF from its repository. Ordena, SupportFlow AI and TrackBet use animated sequences of the real screenshots in their repositories; the website sequences use captured views of the public sites. FotoLista uses its real interface screenshot. The generated sequences are presentations of screenshots, rather than continuous recordings of interaction.
 
