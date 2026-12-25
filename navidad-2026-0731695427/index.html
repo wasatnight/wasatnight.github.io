@@ -238,6 +238,65 @@ body:has(#stage-letter:not([hidden])) .theatre-figure{opacity:.30}
 .photo-cover h2 span{display:inline-block;font-size:.82em;font-style:italic;color:#526647;letter-spacing:-.02em;margin-top:6px}
 .photo-cover .little-hearts{margin-top:0;font-size:19px}
 @media(max-width:360px){.folio-front.photo-cover{gap:15px;padding:21px}.photo-cover h2{font-size:26px}}
+
+/* Motion polish: one continuous, restrained paper-opening sequence. */
+:root{--ease-paper:cubic-bezier(.22,.78,.24,1);--ease-settle:cubic-bezier(.2,.65,.3,1)}
+.stage{animation:stage-arrive .52s var(--ease-paper) both}
+@keyframes stage-arrive{0%{opacity:0;transform:translateY(9px) scale(.985)}100%{opacity:1;transform:none}}
+.stage.leaving{pointer-events:none;animation:stage-depart .22s ease-in both}
+@keyframes stage-depart{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-7px) scale(.99)}}
+.envelope-button{transition:transform .34s var(--ease-settle);transform-style:preserve-3d}
+.envelope-button.dragging{transition:none}
+.ribbon{transition:transform .52s var(--ease-paper),opacity .4s ease;transform-origin:50% 42%}
+.envelope-button.untied .ribbon{transform:translate(-50%,-45%) rotate(-19deg) scale(.92);opacity:0}
+.env-fold{transform-origin:50% 0%;transition:transform .62s var(--ease-paper);-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.env-card{transition:transform .78s var(--ease-paper),box-shadow .6s ease}
+.envelope-button.drawn .env-card{transform:translateY(-65%) rotate(-.6deg);box-shadow:0 18px 18px #7c4d3348}
+.envelope-button.drawn .env-design{transition:opacity .27s ease}
+.folio-front{transition:transform .69s var(--ease-paper),opacity .52s ease;transform-origin:5% 50%;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.folio.open .folio-front{transform:rotateY(-103deg) translateX(-2%);opacity:0}
+.folio-back{transition:opacity .5s ease,transform .65s var(--ease-paper)}
+.folio.open .folio-back{transform:translateY(-5px);opacity:.75}
+#stage-letter:not(.leaving){animation:none}
+.scroll-sheet{animation:scroll-reveal 1.05s var(--ease-paper) both;transform-origin:50% 0;will-change:auto}
+@keyframes scroll-reveal{
+  0%{clip-path:inset(0 -12px calc(100% - 35px) -12px);opacity:.35;transform:translateY(-10px)}
+  18%{opacity:1}
+  83%{clip-path:inset(0 -12px max(0px,calc(100% - 108vh)) -12px);transform:none}
+  100%{clip-path:inset(0 -12px 0 -12px);opacity:1;transform:none}
+}
+.scroll-curl.top{animation:curl-settle .68s var(--ease-paper) both;transform-origin:50% 50%}
+@keyframes curl-settle{0%{transform:scaleX(.93);opacity:.65}100%{transform:none;opacity:1}}
+/* Use full-cycle easing, so the toys glide between poses instead of pausing at every beat. */
+.waltz-glide{animation-duration:7.2s;animation-timing-function:linear}
+.waltz-lady,.waltz-gent,.waltz-dress{animation-duration:3.6s;animation-timing-function:ease-in-out}
+.ballerina,.ballet-arm,.soldier,.soldier-arm{animation-duration:6s}
+.ballet-skirt{animation-duration:3s}
+@keyframes glide-waltz{
+  0%,100%{transform:translate(-11px,0) rotate(-2.5deg)}
+  12.5%{transform:translate(-7px,-2px) rotate(-1.25deg)}
+  25%{transform:translate(1px,-4px) rotate(1.5deg)}
+  37.5%{transform:translate(9px,-2px) rotate(2.5deg)}
+  50%{transform:translate(13px,0) rotate(2.5deg)}
+  62.5%{transform:translate(9px,-2px) rotate(1.25deg)}
+  75%{transform:translate(1px,-4px) rotate(-1.5deg)}
+  87.5%{transform:translate(-7px,-2px) rotate(-2.5deg)}
+}
+@keyframes ballerina-dance{0%,100%{transform:translate(-6px,0) rotate(-4deg)}25%{transform:translate(0,-7px) rotate(3deg)}50%{transform:translate(6px,0) rotate(4deg)}75%{transform:translate(0,-5px) rotate(-2deg)}}
+@keyframes toy-dance{0%,100%{transform:rotate(2deg)}25%{transform:rotate(-2deg) translateY(-3px)}50%{transform:rotate(-2deg)}75%{transform:rotate(2deg) translateY(-3px)}}
+.heart-pop{animation-duration:1.5s;animation-timing-function:cubic-bezier(.19,.68,.26,1)}
+@keyframes heart-pop{
+  0%{opacity:0;transform:translate(0,0) scale(.35) rotate(0)}
+  14%{opacity:1}
+  62%{opacity:.9}
+  100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--rot)) scale(.72)}
+}
+.flake{animation-timing-function:linear}
+@media(prefers-reduced-motion:reduce){
+  .stage,.stage.leaving,.scroll-sheet,.scroll-curl.top,.theatre *{animation:none!important;transition:none!important}
+  .stage.leaving{opacity:0}
+  .scroll-sheet{clip-path:none!important}
+}
 </style>
 </head>
 <body>
@@ -439,7 +498,7 @@ function startMusic(){if(!musicWanted||!music.paused)return;const id=++musicRequ
 musicToggle.addEventListener('click',()=>{if(!music.paused){musicWanted=false;++musicRequest;music.pause();}else{musicWanted=true;musicStarted=true;startMusic();}updateMusic();});
 music.addEventListener('play',updateMusic);music.addEventListener('pause',updateMusic);music.addEventListener('error',updateMusic);
 let locked=false;const wait=ms=>new Promise(r=>setTimeout(r,reduced?15:ms));
-function show(n){stages.forEach((s,i)=>s.hidden=i!==n);window.scrollTo(0,0);const target=n===0?env:n===1?card:n===2?letter:document.getElementById('restart');target.focus({preventScroll:true});}
+function show(n){stages.forEach((s,i)=>{s.classList.remove('leaving');s.hidden=i!==n});window.scrollTo(0,0);const target=n===0?env:n===1?card:n===2?letter:document.getElementById('restart');target.focus({preventScroll:true});}
 function hearts(button){
   if(reduced)return;
   const box=button.getBoundingClientRect(),x=box.left+box.width/2,y=box.top+box.height*.35;
@@ -453,8 +512,8 @@ function hearts(button){
     burst.append(h);setTimeout(()=>h.remove(),2400);
   }
 }
-async function openEnvelope(){if(locked||stages[0].hidden)return;if(!musicStarted&&musicWanted)startMusic();locked=true;env.classList.remove('dragging');env.style.removeProperty('--lift');hearts(env);env.classList.add('untied');await wait(500);env.classList.add('unfolded');await wait(670);env.classList.add('drawn');await wait(850);show(1);locked=false;}
-async function openCard(){if(locked||stages[1].hidden)return;if(musicWanted&&music.paused)startMusic();locked=true;hearts(card);fold.classList.add('open');await wait(850);show(2);locked=false;}
+async function openEnvelope(){if(locked||stages[0].hidden)return;if(!musicStarted&&musicWanted)startMusic();locked=true;env.classList.remove('dragging');env.style.removeProperty('--lift');hearts(env);env.classList.add('untied');await wait(410);env.classList.add('unfolded');await wait(550);env.classList.add('drawn');await wait(700);stages[0].classList.add('leaving');await wait(220);show(1);locked=false;}
+async function openCard(){if(locked||stages[1].hidden)return;if(musicWanted&&music.paused)startMusic();locked=true;hearts(card);fold.classList.add('open');await wait(590);stages[1].classList.add('leaving');await wait(220);show(2);locked=false;}
 function supportSwipe(button,action,drag){
   let pointer=null,startX=0,startY=0;
   button.addEventListener('pointerdown',e=>{if(locked||e.isPrimary===false||e.button!==0)return;pointer=e.pointerId;startX=e.clientX;startY=e.clientY;try{button.setPointerCapture(pointer)}catch{};if(drag)button.classList.add('dragging');});
